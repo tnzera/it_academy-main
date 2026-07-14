@@ -334,7 +334,8 @@ input, select, textarea {
 .secao {
   padding: 28px 16px;
 }
-.secao > div {
+.secao > div,
+.secao > nav {
   max-width: 1180px;
   margin: 0 auto;
 }
@@ -435,7 +436,8 @@ input, select, textarea {
   inset: 0;
   background: radial-gradient(circle at 80% 16%, rgba(255, 255, 255, 0.16), transparent 60%);
 }
-.capa span {
+.capa span,
+.capa figcaption {
   position: relative;   /* fica por cima da imagem */
 }
 .tag {
